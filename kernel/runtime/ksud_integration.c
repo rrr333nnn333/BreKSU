@@ -482,12 +482,12 @@ static unsigned int volumeup_pressed_count = 0;
 
 static bool is_volumedown_enough(unsigned int count)
 {
-    return count >= 3;
+    return count >= 1;
 }
 
 static bool is_volumeup_enough(unsigned int count)
 {
-    return count >= 3;
+    return count >= 1;
 }
 
 int ksu_handle_input_handle_event(unsigned int *type, unsigned int *code, int *value)
