@@ -1,13 +1,6 @@
 name: Rustfmt check
 
 on:
-  push:
-    branches:
-      - 'main'
-      - 'dev'
-    paths:
-      - '.github/workflows/rustfmt.yml'
-      - 'userspace/**'
   pull_request:
     branches:
       - 'main'
